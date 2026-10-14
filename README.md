@@ -14,16 +14,19 @@ I am passionate about building user-friendly applications, learning new technolo
 ---
 
 ### 🛠 Tech Stack
-- **Languages:** Dart, Python, SQL, JavaScript (basic)
-- **Mobile:** Flutter
-- **Backend & DB:** Firebase, REST APIs
-- **AI & Data:** Machine Learning (basics), Data Analysis
-- **Tools:** Git, GitHub, VS Code, Android Studio
-- **Hardware:** Arduino (robotics projects)
+- **Programming:**  Python, Dart, TypeScript, JavaScript, SQL, C, C++
+- **Artificial Intelligence and Text Processing:**  NLP, LLM API, OCR, text processing, semantic search
+- **Software Development:**  Flutter, REST API, Node.js, Firebase, PostgreSQL
+- **Tools and Architecture:**  Git, GitHub, Postman, Clean Architecture
 
 ---
 
 ### 📌 Projects
+- **AI-Powered Resume and Job Posting Matching System | Python, OCR, NLP, LLM, Hybrid Search**
+  Developed a document processing system that extracts and structures education, work experience, and skills from resumes in various file formats using OCR and NLP techniques.
+  Implemented a candidate-ranking mechanism combining hybrid search and weighted scoring to evaluate resume–job posting relevance.
+  Integrated LLM-based explanations to provide contextual insights into candidate–job matching results.
+
 - **DietBuddy** – AI-powered diet & calorie tracking mobile application (Flutter + Firebase + Gemini API)  
   Personalized diet plans, daily nutrition tracking, and chatbot integration.
 
@@ -43,6 +46,7 @@ I am passionate about building user-friendly applications, learning new technolo
 ---
 
 ### 🎯 Interests
+- Applied Artificial Intelligence and Software Development 
 - Mobile Application Development  
 - Artificial Intelligence & Data-Driven Systems  
 - Automation & Productivity Tools  
@@ -52,7 +56,7 @@ I am passionate about building user-friendly applications, learning new technolo
 
 ### 📫 Contact
 - 📧 Email: rgokcee2@hotmail.com
-- 💼 LinkedIn: linkedin.com/in/rumeysa-gokce
+- 💼 LinkedIn: [linkedin.com/in/rumeysa-gokce](https://www.linkedin.com/in/rumeysa-gokce/)
 - 🌐 GitHub: [github.com/rgkce](https://github.com/rgkce)
 
 ---
@@ -78,16 +82,19 @@ Gerçek dünya problemlerine çözüm üreten uygulamalar geliştirmeyi ve yeni 
 ---
 
 ### 🛠 Teknik Yetenekler
-- **Diller:** Dart, Python, SQL, JavaScript (temel)
-- **Mobil:** Flutter
-- **Backend & DB:** Firebase, REST API
-- **Yapay Zekâ & Veri:** Makine Öğrenmesi (temel), Veri Analizi
-- **Araçlar:** Git, GitHub, VS Code, Android Studio
-- **Donanım:** Arduino (robotik projeler)
+- **Programlama:**  Python, Dart, TypeScript, JavaScript, SQL, C, C++
+- **Yapay Zeka ve Metin İşleme:**  NLP, LLM API, OCR, metin işleme, anlamsal arama
+- **Yazılım Geliştirme:**  Flutter, REST API, Node.js, Firebase, PostgreSQL
+- **Araçlar ve Mimari:**  Git, GitHub, Postman, Temiz Mimari
 
 ---
 
 ### 📌 Projeler
+- **Yapay Zeka Destekli Özgeçmiş ve İş İlanı Eşleştirme Sistemi | Python, OCR, NLP, LLM, Hibrit Arama**
+  OCR ve NLP tekniklerini kullanarak çeşitli dosya formatlarındaki özgeçmişlerden eğitim, iş deneyimi ve becerileri ayıklayan ve yapılandıran bir belge işleme sistemi geliştirdim.
+  Özgeçmiş ile iş ilanı arasındaki alaka düzeyini değerlendirmek için hibrit arama ve ağırlıklı puanlamayı birleştiren bir aday sıralama mekanizması uyguladım.
+  Aday-iş eşleştirme sonuçlarına ilişkin bağlamsal içgörüler sağlamak için LLM tabanlı açıklamaları entegre ettim.
+
 - **DietBuddy** – Yapay zekâ destekli diyet ve kalori takip mobil uygulaması (Flutter + Firebase + Gemini API).  
 
 - **Veri Analizi & Makine Öğrenmesi Projeleri**  
@@ -106,6 +113,7 @@ Gerçek dünya problemlerine çözüm üreten uygulamalar geliştirmeyi ve yeni 
 ---
 
 ### 🎯 İlgi Alanları
+- Uygulamalı Yapay Zeka ve Yazılım Geliştirme
 - Mobil Uygulama Geliştirme  
 - Yapay Zekâ & Veri Odaklı Sistemler  
 - Otomasyon  
@@ -115,7 +123,7 @@ Gerçek dünya problemlerine çözüm üreten uygulamalar geliştirmeyi ve yeni 
 
 ### 📫 İletişim
 - 📧 Email: rgokcee2@hotmail.com
-- 💼 LinkedIn: linkedin.com/in/rumeysa-gokce
+- 💼 LinkedIn: [linkedin.com/in/rumeysa-gokce](https://www.linkedin.com/in/rumeysa-gokce/)
 - 🌐 GitHub: [github.com/rgkce](https://github.com/rgkce)
 
 <!--
