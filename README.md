@@ -1,7 +1,7 @@
 ## 👋 Hi, I'm Rümeysa Gökçe
 
 🎓 Computer Engineering Graduate & Master’s Student  
-💻 Junior Flutter Developer | AI & Data-Oriented Projects Enthusiast  
+💻 Computer Engineer | Applied Artificial Intelligence and Software Development 
 
 ---
 
@@ -69,7 +69,7 @@ I am passionate about building user-friendly applications, learning new technolo
 ## 👋 Merhaba, ben Rümeysa Gökçe
 
 🎓 Bilgisayar Mühendisliği Mezunu & Yüksek Lisans Öğrencisi  
-💻 Junior Flutter Developer | Yapay Zekâ ve Veri Odaklı Projelere İlgi Duyan  
+💻 Bilgisayar Mühendisi | Uygulamalı Yapay Zeka ve Yazılım Geliştirme 
 
 ---
 
